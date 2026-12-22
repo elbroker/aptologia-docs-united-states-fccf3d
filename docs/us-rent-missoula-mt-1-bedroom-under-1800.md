@@ -1,0 +1,12 @@
+# 139 1-Bedroom Apartments for Rent in Missoula, MT Under $1,800
+
+> 1-Bedroom Apartments for Rent in Missoula, MT Under $1,800: 139 listings, from $875. Median $1,195/mo. Prices in USD per month. Figures from active…
+
+## Data summary
+
+1. How many 1-bedroom apartments for rent in Missoula, MT under $1,800 are there? 139 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of 1-bedroom apartments for rent in Missoula, MT under $1,800? There are 139 1-bedroom apartments for rent in Missoula, MT under $1,800 today. The median rent is $1,195 per month; 8 in 10 are between $875 and $1,596. Per sq ft: $1.78.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/missoula-mt/1-bedroom-under-1800](https://www.aptologia.com/us/rent/missoula-mt/1-bedroom-under-1800)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
